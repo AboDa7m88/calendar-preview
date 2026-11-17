@@ -3488,3 +3488,26 @@ select.client-filter {
         text-overflow: clip;
     }
 }
+@media (max-width: 600px) {
+    .panel:has(#calendarGrid) #todayBtn,
+    .panel:has(#calendarGrid) #dateSearchToggle {
+        flex: 0 0 26px !important;
+        width: 26px !important;
+        min-width: 26px !important;
+        height: 26px !important;
+        min-height: 26px !important;
+    }
+
+    .panel:has(#calendarGrid) #todayBtn {
+        font-size: 13px !important;
+    }
+
+    .panel:has(#calendarGrid) #dateSearchToggle svg {
+        width: 18px !important;
+        height: 18px !important;
+    }
+
+    .panel:has(#calendarGrid) .cal-month {
+        font-size: 19px !important;
+    }
+}
